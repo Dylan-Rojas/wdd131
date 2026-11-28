@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Avaliação de Produto</title>
+
+    <link rel="stylesheet" href="styles/formulario.css">
+
+    <script src="scripts/formulario.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Avaliação de Produto</h1>
+    </header>
+
+    <main>
+        <form method="get" action="avaliacao.html">
+
+            <!-- Produto -->
+            <label for="productName">Nome do Produto</label>
+            <select id="productName" name="productName" required>
+                <option value="" disabled selected>
+                    Selecione um Produto...
+                </option>
+            </select>
+
+            <!-- Classificação -->
+            <fieldset>
+                <legend>Classificação Geral</legend>
+
+                <label>
+                    <input type="radio" name="rating" value="1" required>
+                    ☆
+                </label>
+
+                <label>
+                    <input type="radio" name="rating" value="2">
+                    ☆☆
+                </label>
+
+                <label>
+                    <input type="radio" name="rating" value="3">
+                    ☆☆☆
+                </label>
+
+                <label>
+                    <input type="radio" name="rating" value="4">
+                    ☆☆☆☆
+                </label>
+
+                <label>
+                    <input type="radio" name="rating" value="5">
+                    ☆☆☆☆☆
+                </label>
+            </fieldset>
+
+            <!-- Data -->
+            <label for="installDate">Data de Instalação</label>
+            <input
+                type="date"
+                id="installDate"
+                name="installDate"
+                required
+            >
+
+            <!-- Recursos -->
+            <fieldset>
+                <legend>Recursos Úteis</legend>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="durability"
+                        name="features"
+                        value="Durabilidade">
+                    Durabilidade
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="ease"
+                        name="features"
+                        value="Facilidade de Uso">
+                    Facilidade de Uso
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="performance"
+                        name="features"
+                        value="Desempenho">
+                    Desempenho
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="design"
+                        name="features"
+                        value="Design">
+                    Design
+                </label>
+            </fieldset>
+
+            <!-- Avaliação -->
+            <label for="review">
+                Avaliação Escrita
+            </label>
+
+            <textarea
+                id="review"
+                name="review"
+                rows="6">
+            </textarea>
+
+            <!-- Usuário -->
+            <label for="userName">
+                Nome de Usuário
+            </label>
+
+            <input
+                type="text"
+                id="userName"
+                name="userName">
+
+            <!-- Botão -->
+            <input
+                type="submit"
+                value="Enviar Avaliação">
+
+        </form>
+    </main>
+
+    <footer>
+        <p>
+            © <span id="currentyear"></span> | Dylan Rojas | Brasil
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+
+</body>
+</html>
