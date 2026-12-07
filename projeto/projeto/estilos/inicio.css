@@ -1,0 +1,138 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#111827);
+    color: white;
+    min-height: 100vh;
+}
+
+
+header{
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(8px);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #3b82f6;
+}
+
+header h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #60a5fa;
+    text-shadow: 0 0 15px rgba(96,165,250,0.7);
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 8px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    background-color: #3b82f6;
+    box-shadow: 0 0 15px #3b82f6;
+}
+
+
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2{
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #60a5fa;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: auto;
+}
+
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.gallery div{
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.4s;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.gallery div:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(59,130,246,0.6);
+}
+
+.gallery img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.gallery h3{
+    padding: 15px;
+    font-size: 1.3rem;
+    color: #f8fafc;
+}
+
+
+footer{
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    background: rgba(0,0,0,0.8);
+    color: #94a3b8;
+}
+
+
+@media (max-width: 768px){
+
+    .hero h2{
+        font-size: 2rem;
+    }
+
+    .gallery{
+        padding: 20px;
+    }
+}
+
+.btn-jogo{
+    display: inline-block;
+    margin: 15px 0 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(45deg, #2563eb, #3b82f6);
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-jogo:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #3b82f6;
+}
