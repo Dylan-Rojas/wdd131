@@ -73,14 +73,14 @@ main{
     color:#dbeafe;
 }
 
-/* RESET */
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
-/* FUNDO DA PÁGINA */
+
 body{
     font-family:'Segoe UI', sans-serif;
 
@@ -159,4 +159,21 @@ footer{
     color:#94a3b8;
 
     margin-top:50px;
+}
+
+@media (max-width:768px){
+    .jogo{
+        flex-direction:column;
+    }
+
+    .jogo img{
+        width:100%;
+        height:auto;
+    }
+}
+
+nav a:focus,
+.btn-jogo:focus{
+    outline: 2px solid #60a5fa;
+    outline-offset: 2px;
 }
