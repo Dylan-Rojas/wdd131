@@ -39,3 +39,23 @@ document.querySelector("#currentyear").textContent =
 
 document.querySelector("#lastModified").textContent =
     `Última Modificação: ${document.lastModified}`;
+
+    let contador =
+    Number(localStorage.getItem("reviews")) || 0;
+
+contador++;
+
+localStorage.setItem("reviews", contador);
+
+
+if(products.length > 0){
+    console.log("Produtos carregados");
+}
+
+function carregarProdutos() {
+    ...
+}
+
+function atualizarRodape() {
+    ...
+}
